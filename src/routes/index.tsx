@@ -56,7 +56,8 @@ function Nav() {
 function AnnouncementBar() {
   return (
     <div className="bg-espresso text-cream text-center text-[11px] tracking-[0.22em] uppercase py-2.5 font-medium">
-      Sign up for 20% off your first order. <a href="#contact" className="text-gold ml-2 underline underline-offset-4">Subscribe</a>
+      Sign up for 20% off your first order.{" "}
+      <a href="#contact" className="text-gold ml-2 underline underline-offset-4">Subscribe</a>
     </div>
   );
 }
@@ -67,12 +68,13 @@ function Hero() {
       <Nav />
       <div className="mx-auto max-w-[1320px] px-6 md:px-10 pt-32 md:pt-40 pb-20 md:pb-28">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-8 items-center">
+
           {/* left small tile */}
           <div className="hidden lg:block lg:col-span-3 relative animate-rise">
-            <div className="overflow-hidden rounded-3xl aspect-[3/4]">
+            <div data-reveal="left" className="overflow-hidden rounded-3xl aspect-[3/4]">
               <video src={aboutChocVideo} autoPlay loop muted playsInline className="h-full w-full object-cover" />
             </div>
-            <p className="font-script text-2xl text-cocoa/70 mt-6 rotate-[-6deg] pl-4">
+            <p data-reveal="fade" data-reveal-delay="300" className="font-script text-2xl text-cocoa/70 mt-6 rotate-[-6deg] pl-4">
               Chocolate candies with love
             </p>
           </div>
@@ -80,23 +82,23 @@ function Hero() {
           {/* headline center */}
           <div className="lg:col-span-6 text-center relative animate-rise" style={{ animationDelay: "80ms" }}>
             <div className="mx-auto max-w-2xl">
-              <div className="mb-6 flex items-center justify-center gap-3 text-[11px] uppercase tracking-[0.32em] text-cocoa/70">
+              <div data-reveal="fade" className="mb-6 flex items-center justify-center gap-3 text-[11px] uppercase tracking-[0.32em] text-cocoa/70">
                 <span className="h-px w-8 bg-cocoa/40" />
                 Maison de Chocolat · Est. 1974
                 <span className="h-px w-8 bg-cocoa/40" />
               </div>
-              <h1 className="font-display text-[52px] leading-[0.95] md:text-[86px] md:leading-[0.92] text-espresso">
+              <h1 data-reveal="up" data-reveal-delay="100" className="font-display text-[52px] leading-[0.95] md:text-[86px] md:leading-[0.92] text-espresso">
                 Exclusive
                 <br />
                 <span className="italic font-normal">Chocolate</span> <span className="text-gold">&amp;</span>
                 <br />
                 Sweeties
               </h1>
-              <p className="mt-8 mx-auto max-w-md text-[15px] leading-relaxed text-body">
+              <p data-reveal="up" data-reveal-delay="200" className="mt-8 mx-auto max-w-md text-[15px] leading-relaxed text-body">
                 Small-batch confections from single-origin cocoa, tempered by hand
                 in our Antwerp atelier. Slow, sensory, obsessively crafted.
               </p>
-              <div className="mt-10 flex items-center justify-center gap-4 flex-wrap">
+              <div data-reveal="up" data-reveal-delay="300" className="mt-10 flex items-center justify-center gap-4 flex-wrap">
                 <a href="#collection" className="group inline-flex items-center gap-3 rounded-full bg-espresso px-8 py-4 text-xs font-semibold uppercase tracking-[0.24em] text-cream transition hover:bg-cocoa hover:shadow-[0_20px_50px_-20px_rgba(43,24,16,0.6)]">
                   Learn More
                   <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
@@ -108,18 +110,18 @@ function Hero() {
             </div>
           </div>
 
-          {/* right image */}
+          {/* right tile */}
           <div className="lg:col-span-3 relative animate-rise" style={{ animationDelay: "160ms" }}>
-            <div className="overflow-hidden rounded-3xl aspect-[3/4]">
+            <div data-reveal="right" className="overflow-hidden rounded-3xl aspect-[3/4]">
               <video src={heroSideVideo} autoPlay loop muted playsInline className="h-full w-full object-cover" />
             </div>
             <div className="hidden lg:block absolute -bottom-8 -left-10 h-20 w-20 rounded-full bg-gold-soft/40 blur-2xl" />
           </div>
         </div>
 
-        {/* Full-bleed hero image */}
+        {/* Full-bleed hero bottom row */}
         <div className="mt-14 md:mt-20 grid grid-cols-1 md:grid-cols-12 gap-6">
-          <div className="md:col-span-8 overflow-hidden rounded-3xl aspect-[16/10] relative">
+          <div data-reveal="scale" className="md:col-span-8 overflow-hidden rounded-3xl aspect-[16/10] relative">
             <video src={heroMainVideo} autoPlay loop muted playsInline className="h-full w-full object-cover" />
             <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
               <p className="font-script text-2xl md:text-3xl text-cream drop-shadow-lg">— une petite indulgence</p>
@@ -127,14 +129,14 @@ function Hero() {
             </div>
           </div>
           <div className="md:col-span-4 grid grid-rows-2 gap-6">
-            <div className="rounded-3xl bg-blush p-8 flex flex-col justify-between">
+            <div data-reveal="right" data-reveal-delay="100" className="rounded-3xl bg-blush p-8 flex flex-col justify-between">
               <span className="text-[11px] uppercase tracking-[0.24em] text-cocoa">Since 1974</span>
               <div>
                 <p className="font-display text-5xl text-espresso">27</p>
                 <p className="text-sm text-body mt-2">Awards for craftsmanship across three continents.</p>
               </div>
             </div>
-            <div className="rounded-3xl bg-espresso p-8 text-cream flex flex-col justify-between">
+            <div data-reveal="right" data-reveal-delay="200" className="rounded-3xl bg-espresso p-8 text-cream flex flex-col justify-between">
               <span className="text-[11px] uppercase tracking-[0.24em] text-gold">Cacao</span>
               <div>
                 <p className="font-display text-5xl">72%</p>
@@ -152,33 +154,37 @@ function About() {
   return (
     <section id="about" className="bg-cream-deep py-24 md:py-36">
       <div className="mx-auto max-w-[1320px] px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
-        <div className="lg:col-span-6 relative">
+
+        {/* video block */}
+        <div data-reveal="left" className="lg:col-span-6 relative">
           <div className="overflow-hidden rounded-3xl">
-              <video src={aboutChocVideo} autoPlay loop muted playsInline className="w-full h-auto" style={{ aspectRatio: "unset" }} />
-            </div>
-          <div className="absolute -bottom-6 -right-6 hidden md:block bg-cream rounded-2xl px-6 py-5 shadow-[0_20px_60px_-30px_rgba(43,24,16,0.35)]">
+            <video src={aboutChocVideo} autoPlay loop muted playsInline className="w-full h-auto" style={{ aspectRatio: "unset" }} />
+          </div>
+          <div data-reveal="scale" data-reveal-delay="300" className="absolute -bottom-6 -right-6 hidden md:block bg-cream rounded-2xl px-6 py-5 shadow-[0_20px_60px_-30px_rgba(43,24,16,0.35)]">
             <p className="font-script text-2xl text-gold">handmade</p>
             <p className="text-[11px] uppercase tracking-[0.24em] text-espresso mt-1">every single piece</p>
           </div>
         </div>
+
+        {/* text block */}
         <div className="lg:col-span-6 lg:pl-8">
-          <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-gold mb-6">
+          <div data-reveal="up" className="flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-gold mb-6">
             <span className="h-px w-10 bg-gold/60" />
             About our company
           </div>
-          <h2 className="font-display text-4xl md:text-6xl leading-[1.02] text-espresso">
+          <h2 data-reveal="up" data-reveal-delay="100" className="font-display text-4xl md:text-6xl leading-[1.02] text-espresso">
             We create
             <br />
             <span className="italic font-normal">incredibly tasty</span>
             <br />
             chocolate
           </h2>
-          <p className="mt-8 max-w-lg text-[15px] leading-relaxed text-body">
+          <p data-reveal="up" data-reveal-delay="200" className="mt-8 max-w-lg text-[15px] leading-relaxed text-body">
             Our mission is to make every ceremony feel like a private tasting. From
             bean selection in Ghana and Ecuador to the final gold-leaf finish, each
             step happens under one roof — and under obsessive attention.
           </p>
-          <div className="mt-10 flex items-end gap-8">
+          <div data-reveal="up" data-reveal-delay="300" className="mt-10 flex items-end gap-8">
             <div>
               <p className="font-script text-3xl text-cocoa leading-none">Anna J. Peterson</p>
               <p className="text-[11px] uppercase tracking-[0.28em] text-espresso mt-3">Founder of Company</p>
@@ -209,24 +215,33 @@ function Collection() {
   return (
     <section id="collection" className="bg-cream py-24 md:py-32">
       <div className="mx-auto max-w-[1320px] px-6 md:px-10">
+
+        {/* heading row */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
           <div>
-            <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-gold mb-5">
+            <div data-reveal="left" className="flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-gold mb-5">
               <span className="h-px w-10 bg-gold/60" />
               The Collection
             </div>
-            <h2 className="font-display text-4xl md:text-6xl text-espresso max-w-xl leading-[1.05]">
+            <h2 data-reveal="left" data-reveal-delay="100" className="font-display text-4xl md:text-6xl text-espresso max-w-xl leading-[1.05]">
               Little pieces of <span className="italic">joy</span>, made to share.
             </h2>
           </div>
-          <a href="#" className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.24em] text-espresso border-b border-espresso/30 pb-1 hover:text-gold hover:border-gold transition self-start md:self-end">
+          <a data-reveal="right" href="#" className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.24em] text-espresso border-b border-espresso/30 pb-1 hover:text-gold hover:border-gold transition self-start md:self-end">
             View full menu <ArrowRight className="h-3.5 w-3.5" />
           </a>
         </div>
 
+        {/* product grid — each card staggers in */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {products.map((p, i) => (
-            <a key={p.name} href="#" className="group block">
+            <a
+              key={p.name}
+              href="#"
+              data-reveal="up"
+              data-reveal-delay={String((i + 1) * 100) as "100" | "200" | "300" | "400"}
+              className="group block"
+            >
               <div className="relative overflow-hidden rounded-3xl aspect-[4/5] bg-blush">
                 <img src={p.img} alt={p.name} className="h-full w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.06]" loading="lazy" />
                 <div className="absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -247,9 +262,10 @@ function Collection() {
           ))}
         </div>
 
-        <div className="mt-14 flex items-center justify-center gap-2">
-          {[0,1,2,3,4].map((i) => (
-            <span key={i} className={`h-1.5 rounded-full transition-all ${i===0?"w-8 bg-espresso":"w-1.5 bg-espresso/25"}`} />
+        {/* dots */}
+        <div data-reveal="fade" data-reveal-delay="400" className="mt-14 flex items-center justify-center gap-2">
+          {[0, 1, 2, 3, 4].map((i) => (
+            <span key={i} className={`h-1.5 rounded-full transition-all ${i === 0 ? "w-8 bg-espresso" : "w-1.5 bg-espresso/25"}`} />
           ))}
         </div>
       </div>
@@ -261,24 +277,26 @@ function Story() {
   return (
     <section id="story" className="relative bg-espresso text-cream py-24 md:py-32 overflow-hidden">
       <div className="mx-auto max-w-[1320px] px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        {/* text side */}
         <div className="lg:col-span-5 order-2 lg:order-1">
-          <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-gold mb-6">
+          <div data-reveal="left" className="flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-gold mb-6">
             <span className="h-px w-10 bg-gold/60" />
             Why our company
           </div>
-          <h2 className="font-display text-4xl md:text-6xl leading-[1.02] text-cream">
+          <h2 data-reveal="left" data-reveal-delay="100" className="font-display text-4xl md:text-6xl leading-[1.02] text-cream">
             How a sweet
             <br />
             <span className="italic text-gold-soft">fairy world</span>
             <br />
             is created
           </h2>
-          <p className="mt-8 text-[15px] leading-relaxed text-cream/70 max-w-md">
+          <p data-reveal="left" data-reveal-delay="200" className="mt-8 text-[15px] leading-relaxed text-cream/70 max-w-md">
             Fifty years of temperature charts, hand-selected pods, and copper cauldrons.
             Master chocolatier Jean-Luc still walks the floor at 5am. Every praline is a
             small ceremony — never a product.
           </p>
-          <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
+          <div data-reveal="up" data-reveal-delay="300" className="mt-10 grid grid-cols-3 gap-6 max-w-md">
             {[
               { n: "50", l: "Years of craft" },
               { n: "12", l: "Master chocolatiers" },
@@ -290,16 +308,18 @@ function Story() {
               </div>
             ))}
           </div>
-          <a href="#collection" className="mt-10 inline-flex items-center gap-3 rounded-full border border-gold/60 text-gold px-8 py-4 text-xs font-semibold uppercase tracking-[0.24em] hover:bg-gold hover:text-espresso transition">
+          <a data-reveal="up" data-reveal-delay="400" href="#collection" className="mt-10 inline-flex items-center gap-3 rounded-full border border-gold/60 text-gold px-8 py-4 text-xs font-semibold uppercase tracking-[0.24em] hover:bg-gold hover:text-espresso transition">
             Explore the atelier
             <ArrowRight className="h-3.5 w-3.5" />
           </a>
         </div>
-        <div className="lg:col-span-7 order-1 lg:order-2 relative">
+
+        {/* video side */}
+        <div data-reveal="right" className="lg:col-span-7 order-1 lg:order-2 relative">
           <div className="overflow-hidden rounded-3xl aspect-[16/11]">
             <video src={founderVideo} autoPlay loop muted playsInline className="h-full w-full object-cover" />
           </div>
-          <p className="font-script text-3xl text-gold-soft absolute -top-6 -left-4 md:-left-10 rotate-[-4deg]">
+          <p data-reveal="fade" data-reveal-delay="200" className="font-script text-3xl text-gold-soft absolute -top-6 -left-4 md:-left-10 rotate-[-4deg]">
             Delicious chocolate...
           </p>
         </div>
@@ -312,13 +332,13 @@ function Testimonial() {
   return (
     <section className="bg-blush py-24 md:py-32">
       <div className="mx-auto max-w-[1000px] px-6 md:px-10 text-center">
-        <p className="font-script text-3xl text-gold mb-8">— a moment worth savoring</p>
-        <p className="font-display text-3xl md:text-5xl leading-[1.15] text-espresso italic">
+        <p data-reveal="fade" className="font-script text-3xl text-gold mb-8">— a moment worth savoring</p>
+        <p data-reveal="up" data-reveal-delay="100" className="font-display text-3xl md:text-5xl leading-[1.15] text-espresso italic">
           &ldquo;Each bite feels like a small, deliberate ceremony —
           the kind of chocolate that reminds you why the classics
           were called classics.&rdquo;
         </p>
-        <div className="mt-12 flex items-center justify-center gap-4">
+        <div data-reveal="up" data-reveal-delay="200" className="mt-12 flex items-center justify-center gap-4">
           <div className="h-14 w-14 rounded-full bg-espresso/80 grid place-items-center text-cream font-display text-lg">CV</div>
           <div className="text-left">
             <p className="font-medium text-espresso">Camille Vaillant</p>
@@ -338,19 +358,19 @@ function Contact() {
         <div className="absolute inset-0 bg-gradient-to-b from-cream/30 via-cream/10 to-cream/60" />
         <div className="absolute inset-0 flex items-center justify-center px-6">
           <div className="text-center max-w-2xl">
-            <p className="text-[11px] uppercase tracking-[0.32em] text-espresso mb-5">Visit Us Today</p>
-            <h2 className="font-display text-5xl md:text-7xl text-espresso">
+            <p data-reveal="fade" className="text-[11px] uppercase tracking-[0.32em] text-espresso mb-5">Visit Us Today</p>
+            <h2 data-reveal="up" data-reveal-delay="100" className="font-display text-5xl md:text-7xl text-espresso">
               Contact<span className="font-script text-gold italic ml-3">us</span>
             </h2>
-            <p className="mt-6 text-espresso/80">Friedrichstrasse 123, 10117 Berlin, Germany</p>
-            <a href="mailto:hello@estiene.co" className="text-cocoa underline underline-offset-4">hello@estiene.co</a>
+            <p data-reveal="up" data-reveal-delay="200" className="mt-6 text-espresso/80">Friedrichstrasse 123, 10117 Berlin, Germany</p>
+            <a data-reveal="fade" data-reveal-delay="300" href="mailto:hello@estiene.co" className="text-cocoa underline underline-offset-4">hello@estiene.co</a>
           </div>
         </div>
       </div>
 
       <div className="bg-espresso text-cream">
         <div className="mx-auto max-w-[1320px] px-6 md:px-10 py-16 grid grid-cols-1 md:grid-cols-4 gap-10">
-          <div className="md:col-span-2">
+          <div data-reveal="up" className="md:col-span-2">
             <p className="font-display text-3xl">Estiène<span className="text-gold">.</span></p>
             <p className="mt-4 max-w-sm text-sm text-cream/60 leading-relaxed">
               Maison de chocolat — handcrafted confections, single-origin cocoa,
@@ -361,7 +381,7 @@ function Contact() {
               <button className="rounded-full bg-gold px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-espresso hover:bg-gold-soft transition">Subscribe</button>
             </form>
           </div>
-          <div>
+          <div data-reveal="up" data-reveal-delay="100">
             <p className="text-[11px] uppercase tracking-[0.28em] text-gold mb-5">Explore</p>
             <ul className="space-y-3 text-sm text-cream/70">
               <li><a href="#collection" className="hover:text-gold transition">Collection</a></li>
@@ -370,7 +390,7 @@ function Contact() {
               <li><a href="#contact" className="hover:text-gold transition">Visit</a></li>
             </ul>
           </div>
-          <div>
+          <div data-reveal="up" data-reveal-delay="200">
             <p className="text-[11px] uppercase tracking-[0.28em] text-gold mb-5">Follow</p>
             <div className="flex gap-3">
               <a href="#" aria-label="Instagram" className="grid h-10 w-10 place-items-center rounded-full border border-cream/20 hover:border-gold hover:text-gold transition"><Instagram className="h-4 w-4" /></a>
